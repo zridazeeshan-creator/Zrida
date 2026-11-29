@@ -12,7 +12,7 @@ pen = turtle.Turtle()
 pen.speed(5)
 pen.pensize(3)
 
-# Function to draw a triangle
+# Function to drlfaw a triangle
 def draw_triangle(x, y, color):
     pen.penup()
     pen.goto(x, y)

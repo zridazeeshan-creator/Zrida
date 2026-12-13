@@ -1,0 +1,21 @@
+print("WELCOME TO MY SLAM BOOK!")
+
+name = input("What is your name? ")
+nickname = input("What is your nickname? ")
+age = input("How old are you? ")
+color = input("What is your favourite color? ")
+food = input("What is your favourite food? ")
+hobby = input("What is your hobby? ")
+best_friend = input("Who is your best friend? ")
+
+print("\n===== MY SLAM BOOK =====")
+
+print("Name:", name)
+print("Nickname:", nickname)
+print("Age:", age)
+print("Favourite Color:", color)
+print("Favourite Food:", food)
+print("Hobby:", hobby)
+print("Best Friend:", best_friend)
+
+print("\nTHANK YOU FOR FILLING MY SLAM BOOK!")

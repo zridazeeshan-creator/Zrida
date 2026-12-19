@@ -1,0 +1,32 @@
+
+print("================================")
+print("       MY SLAM BOOK ❤️")
+print("================================")
+
+name = input("Enter your name: ")
+nickname = input("Enter your nickname: ")
+age = input("Enter your age: ")
+favorite_color = input("What is your favorite color? ")
+favorite_food = input("What is your favorite food? ")
+favorite_subject = input("What is your favorite subject? ")
+hobby = input("What is your hobby? ")
+best_friend = input("Who is your best friend? ")
+dream = input("What is your dream? ")
+
+print("\n================================")
+print("       MY SLAM BOOK")
+print("================================")
+
+print("Name:", name)
+print("Nickname:", nickname)
+print("Age:", age)
+print("Favorite Color:", favorite_color)
+print("Favorite Food:", favorite_food)
+print("Favorite Subject:", favorite_subject)
+print("Hobby:", hobby)
+print("Best Friend:", best_friend)
+print("Dream:", dream)
+
+print("================================")
+print("   THANK YOU FOR FILLING IT! ❤️")
+print("================================")
